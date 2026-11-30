@@ -5,7 +5,7 @@
     "deepseek-v4-1-flash",
     "qwen3-8-max-preview"
   ],
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "models": {
     "anthropic-claude-fable-5": {
       "prices": [
@@ -384,6 +384,19 @@
           "context_display": "1M",
           "input": 5.0,
           "output": 25.0,
+          "provider": "Amazon Bedrock",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.5,
+          "context": 1000000,
+          "context_display": "1M",
+          "input": 5.0,
+          "output": 25.0,
           "provider": "Google",
           "quantization": "unknown",
           "sources": [
@@ -403,19 +416,6 @@
             "openrouter"
           ],
           "tier": null
-        },
-        {
-          "cached": 1.0,
-          "context": 1000000,
-          "context_display": "1M",
-          "input": 10.0,
-          "output": 50.0,
-          "provider": "Anthropic",
-          "quantization": "unknown",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fast"
         }
       ],
       "prices_best": [
@@ -438,6 +438,19 @@
           "context_display": "1M",
           "input": 5.0,
           "output": 25.0,
+          "provider": "Amazon Bedrock",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.5,
+          "context": 1000000,
+          "context_display": "1M",
+          "input": 5.0,
+          "output": 25.0,
           "provider": "Google",
           "quantization": "unknown",
           "sources": [
@@ -459,7 +472,7 @@
           "tier": null
         }
       ],
-      "provider_total": 5,
+      "provider_total": 6,
       "specs": [
         {
           "context": 1000000,
@@ -1781,6 +1794,19 @@
       "prices": [
         {
           "cached": 0.13,
+          "context": 160000,
+          "context_display": "160K",
+          "input": 0.26,
+          "output": 0.38,
+          "provider": "Venice",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.13,
           "context": 163840,
           "context_display": "164K",
           "input": 0.26,
@@ -1825,6 +1851,19 @@
       "prices_best": [
         {
           "cached": 0.13,
+          "context": 160000,
+          "context_display": "160K",
+          "input": 0.26,
+          "output": 0.38,
+          "provider": "Venice",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.13,
           "context": 163840,
           "context_display": "164K",
           "input": 0.26,
@@ -1866,7 +1905,7 @@
           "tier": null
         }
       ],
-      "provider_total": 10,
+      "provider_total": 11,
       "specs": [
         {
           "context": 163840,
@@ -1919,11 +1958,15 @@
       "prices": [
         {
           "cached": 0.014,
+          "context": 1048576,
+          "context_display": "1.05M",
           "input": 0.07,
           "output": 0.14,
           "provider": "Fireworks",
+          "quantization": "unknown",
           "sources": [
-            "litellm"
+            "litellm",
+            "openrouter"
           ],
           "tier": null
         },
@@ -1941,19 +1984,6 @@
           "tier": "fp8/flex"
         },
         {
-          "cached": 0.018,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "input": 0.09,
-          "output": 0.18,
-          "provider": "DeepInfra",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
-        },
-        {
           "cached": 0.028,
           "input": 0.13,
           "output": 0.26,
@@ -1962,19 +1992,6 @@
             "litellm"
           ],
           "tier": null
-        },
-        {
-          "cached": 0.027,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "input": 0.135,
-          "output": 0.27,
-          "provider": "DeepInfra",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8/priority"
         },
         {
           "cached": 0.028,
@@ -2046,11 +2063,15 @@
       "prices_best": [
         {
           "cached": 0.014,
+          "context": 1048576,
+          "context_display": "1.05M",
           "input": 0.07,
           "output": 0.14,
           "provider": "Fireworks",
+          "quantization": "unknown",
           "sources": [
-            "litellm"
+            "litellm",
+            "openrouter"
           ],
           "tier": null
         },
@@ -2144,7 +2165,7 @@
           "tier": null
         }
       ],
-      "provider_total": 36,
+      "provider_total": 37,
       "specs": [
         {
           "context": 1048576,
@@ -2171,19 +2192,6 @@
             "openrouter"
           ],
           "tier": "fp8/flex"
-        },
-        {
-          "cached": 0.015,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "input": 0.06,
-          "output": 0.18,
-          "provider": "DeepInfra",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
         },
         {
           "cached": 0.05,
@@ -2238,19 +2246,6 @@
           "tier": null
         },
         {
-          "cached": 0.0225,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "input": 0.09,
-          "output": 0.27,
-          "provider": "DeepInfra",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8/priority"
-        },
-        {
           "cached": 0.03,
           "input": 0.14,
           "output": 0.28,
@@ -2298,26 +2293,20 @@
           "tier": null
         },
         {
-          "cached": 0.0266,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.05,
-          "input": 0.418,
-          "list_input": 0.44,
-          "list_output": 1.32,
-          "output": 1.254,
-          "provider": "Novita",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
-        },
-        {
           "cached": 0.014,
           "input": 0.44,
           "output": 1.32,
           "provider": "Azure",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.028,
+          "input": 0.44,
+          "output": 1.32,
+          "provider": "Novita",
           "sources": [
             "litellm"
           ],
@@ -2412,22 +2401,6 @@
           "tier": null
         },
         {
-          "cached": 0.0266,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.05,
-          "input": 0.418,
-          "list_input": 0.44,
-          "list_output": 1.32,
-          "output": 1.254,
-          "provider": "Novita",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
-        },
-        {
           "cached": 0.014,
           "input": 0.44,
           "output": 1.32,
@@ -2436,9 +2409,19 @@
             "litellm"
           ],
           "tier": null
+        },
+        {
+          "cached": 0.028,
+          "input": 0.44,
+          "output": 1.32,
+          "provider": "Novita",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
         }
       ],
-      "provider_total": 32,
+      "provider_total": 31,
       "specs": [
         {
           "context": 1048576,
@@ -2580,7 +2563,7 @@
           "tier": null
         }
       ],
-      "provider_total": 7,
+      "provider_total": 6,
       "specs": [
         {
           "context": 1048576,
@@ -2604,6 +2587,19 @@
             "litellm"
           ],
           "tier": null
+        },
+        {
+          "cached": 0.08,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 1.04,
+          "output": 2.08,
+          "provider": "DeepInfra",
+          "quantization": "fp8",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "fp8/flex"
         },
         {
           "cached": 0.108,
@@ -2661,6 +2657,19 @@
           "tier": "fp8/us-east-1"
         },
         {
+          "cached": 0.33,
+          "context": 1000000,
+          "context_display": "1M",
+          "input": 1.65,
+          "output": 3.301,
+          "provider": "Venice",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": null
+        },
+        {
           "cached": 0.16,
           "context": 1048576,
           "context_display": "1.05M",
@@ -2672,6 +2681,19 @@
             "openrouter"
           ],
           "tier": "us"
+        },
+        {
+          "cached": 0.15,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 1.95,
+          "output": 3.9,
+          "provider": "DeepInfra",
+          "quantization": "fp8",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "fp8/priority"
         },
         {
           "cached": 0.13,
@@ -2716,6 +2738,19 @@
           "tier": null
         },
         {
+          "cached": 0.08,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 1.04,
+          "output": 2.08,
+          "provider": "DeepInfra",
+          "quantization": "fp8",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "fp8/flex"
+        },
+        {
           "cached": 0.108,
           "context": 1048576,
           "context_display": "1.05M",
@@ -2725,19 +2760,6 @@
           "list_output": 3.2,
           "output": 2.56,
           "provider": "Novita",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
-        },
-        {
-          "cached": 0.1,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "input": 1.3,
-          "output": 2.6,
-          "provider": "DeepInfra",
           "quantization": "fp8",
           "sources": [
             "openrouter"
@@ -2756,6 +2778,19 @@
             "openrouter"
           ],
           "tier": "fp8"
+        },
+        {
+          "cached": 0.33,
+          "context": 1000000,
+          "context_display": "1M",
+          "input": 1.65,
+          "output": 3.301,
+          "provider": "Venice",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": null
         },
         {
           "cached": 0.16,
@@ -2898,6 +2933,19 @@
           "tier": "fp8"
         },
         {
+          "cached": 0.15,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 1.95,
+          "output": 3.9,
+          "provider": "DeepInfra",
+          "quantization": "fp8",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "fp8/priority"
+        },
+        {
           "cached": 0.132,
           "context": 1048576,
           "context_display": "1.05M",
@@ -3038,8 +3086,8 @@
         {
           "context": 1048576,
           "context_display": "1.05M",
-          "max_output": 943718,
-          "max_output_display": "944K",
+          "max_output": 393216,
+          "max_output_display": "393K",
           "source": "openrouter",
           "tools": true,
           "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
@@ -3050,31 +3098,15 @@
       "epoch": {
         "access": "Open weights",
         "as_of": "2026-09-09",
-        "ci_high": 159.2,
+        "ci_high": 159.13,
         "ci_low": 155.05,
         "country": "China",
         "display": "DeepSeek V4.1 Flash",
-        "eci": 157.01,
+        "eci": 156.98,
         "organization": "DeepSeek",
         "page": "https://epoch.ai/models/deepseek-v4-1-flash"
       },
       "prices": [
-        {
-          "cached": 0.0034,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.3,
-          "input": 0.112,
-          "list_input": 0.16,
-          "list_output": 0.48,
-          "output": 0.336,
-          "provider": "DeepInfra",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8/flex"
-        },
         {
           "cached": 0.0018,
           "context": 1000000,
@@ -3256,6 +3288,19 @@
           "tier": null
         },
         {
+          "cached": 0.0075,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 0.375,
+          "output": 1.5,
+          "provider": "Together",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "us"
+        },
+        {
           "cached": 0.009,
           "context": 1048576,
           "context_display": "1.05M",
@@ -3267,38 +3312,9 @@
             "openrouter"
           ],
           "tier": "us"
-        },
-        {
-          "cached": 0.03,
-          "context": 1000000,
-          "context_display": "1M",
-          "input": 1.5,
-          "output": 6.0,
-          "provider": "Venice",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "ultrafast"
         }
       ],
       "prices_best": [
-        {
-          "cached": 0.0034,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.3,
-          "input": 0.112,
-          "list_input": 0.16,
-          "list_output": 0.48,
-          "output": 0.336,
-          "provider": "DeepInfra",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8/flex"
-        },
         {
           "cached": 0.0018,
           "context": 1000000,
@@ -3311,6 +3327,23 @@
             "openrouter"
           ],
           "tier": null
+        },
+        {
+          "cached": 0.0042,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "discount": 0.3,
+          "input": 0.14,
+          "list_input": 0.2,
+          "list_output": 0.6,
+          "output": 0.42,
+          "provider": "DeepInfra",
+          "quantization": "fp8",
+          "sources": [
+            "deepinfra",
+            "openrouter"
+          ],
+          "tier": "fp8"
         },
         {
           "cached": 0.003,
@@ -3420,13 +3453,13 @@
           "tier": null
         }
       ],
-      "provider_total": 46,
+      "provider_total": 47,
       "specs": [
         {
           "context": 1048576,
           "context_display": "1.05M",
-          "max_output": 393216,
-          "max_output_display": "393K",
+          "max_output": 943718,
+          "max_output_display": "944K",
           "source": "openrouter",
           "tools": true,
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
@@ -3519,20 +3552,17 @@
           "tier": "fp8"
         },
         {
-          "cached": 0.0044,
+          "cached": 0.003,
           "context": 1048576,
           "context_display": "1.05M",
-          "discount": 0.51,
-          "input": 0.147,
-          "list_input": 0.3,
-          "list_output": 0.9,
-          "output": 0.441,
-          "provider": "DeepInfra",
-          "quantization": "fp8",
+          "input": 0.15,
+          "output": 0.6,
+          "provider": "Fireworks",
+          "quantization": "unknown",
           "sources": [
             "openrouter"
           ],
-          "tier": "fp8/priority"
+          "tier": "flex"
         },
         {
           "cached": 0.003,
@@ -3654,6 +3684,19 @@
           "tier": null
         },
         {
+          "cached": 0.0075,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 0.375,
+          "output": 1.5,
+          "provider": "Together",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "us"
+        },
+        {
           "cached": 0.009,
           "context": 1048576,
           "context_display": "1.05M",
@@ -3667,6 +3710,19 @@
           "tier": "us"
         },
         {
+          "cached": 0.012,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 0.6,
+          "output": 2.4,
+          "provider": "Together",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "fast"
+        },
+        {
           "cached": 0.014,
           "context": 1048576,
           "context_display": "1.05M",
@@ -3678,6 +3734,19 @@
             "openrouter"
           ],
           "tier": "fast"
+        },
+        {
+          "cached": 0.03,
+          "context": 1000000,
+          "context_display": "1M",
+          "input": 1.5,
+          "output": 6.0,
+          "provider": "Venice",
+          "quantization": "fp8",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "ultrafast"
         }
       ],
       "prices_best": [
@@ -3734,7 +3803,7 @@
           "sources": [
             "openrouter"
           ],
-          "tier": "spot"
+          "tier": "flex"
         },
         {
           "cached": 0.003,
@@ -3830,7 +3899,7 @@
           "tier": null
         }
       ],
-      "provider_total": 47,
+      "provider_total": 51,
       "specs": [
         {
           "context": 1048576,
@@ -3847,11 +3916,11 @@
       "epoch": {
         "access": "Open weights",
         "as_of": "2026-08-14",
-        "ci_high": 159.42,
-        "ci_low": 155.01,
+        "ci_high": 159.3,
+        "ci_low": 154.95,
         "country": "China",
         "display": "GLM-5.3",
-        "eci": 157.1,
+        "eci": 157.03,
         "organization": "Z.ai (Zhipu AI)",
         "page": "https://epoch.ai/models/glm-5-3"
       },
@@ -3888,6 +3957,19 @@
             "openrouter"
           ],
           "tier": "fp4/flex"
+        },
+        {
+          "cached": 0.13,
+          "context": 1048576,
+          "context_display": "1.05M",
+          "input": 0.7,
+          "output": 2.2,
+          "provider": "Fireworks",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "flex"
         },
         {
           "cached": 0.13,
@@ -4056,6 +4138,19 @@
         },
         {
           "cached": 0.325,
+          "context": 1048575,
+          "context_display": "1.05M",
+          "input": 1.75,
+          "output": 5.5,
+          "provider": "Together",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "us"
+        },
+        {
+          "cached": 0.325,
           "input": 1.75,
           "output": 5.5,
           "provider": "Azure",
@@ -4149,7 +4244,7 @@
           "sources": [
             "openrouter"
           ],
-          "tier": "spot"
+          "tier": "flex"
         },
         {
           "cached": 0.1,
@@ -4258,7 +4353,7 @@
           "tier": null
         }
       ],
-      "provider_total": 54,
+      "provider_total": 56,
       "specs": [
         {
           "context": 1048576,
@@ -4353,11 +4448,11 @@
       "epoch": {
         "access": "Closed weights",
         "as_of": "2026-07-09",
-        "ci_high": 165.58,
-        "ci_low": 160.72,
+        "ci_high": 165.54,
+        "ci_low": 160.66,
         "country": "United States of America",
         "display": "GPT-5.6 Sol",
-        "eci": 163.02,
+        "eci": 162.97,
         "organization": "OpenAI",
         "page": "https://epoch.ai/models/gpt-5-6-sol"
       },
@@ -4497,6 +4592,19 @@
     "gpt-6-1-sol": {
       "prices": [
         {
+          "cached": 0.05,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 1.0,
+          "output": 5.0,
+          "provider": "OpenAI",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "flex"
+        },
+        {
           "cached": 0.1,
           "context": 1050000,
           "context_display": "1.05M",
@@ -4515,7 +4623,7 @@
           "context_display": "1.05M",
           "input": 2.0,
           "output": 10.0,
-          "provider": "OpenAI",
+          "provider": "Azure",
           "quantization": "unknown",
           "sources": [
             "litellm",
@@ -4525,11 +4633,15 @@
         },
         {
           "cached": 0.1,
+          "context": 1050000,
+          "context_display": "1.05M",
           "input": 2.0,
           "output": 10.0,
-          "provider": "Azure",
+          "provider": "OpenAI",
+          "quantization": "unknown",
           "sources": [
-            "litellm"
+            "litellm",
+            "openrouter"
           ],
           "tier": null
         },
@@ -4562,6 +4674,19 @@
       ],
       "prices_best": [
         {
+          "cached": 0.05,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 1.0,
+          "output": 5.0,
+          "provider": "OpenAI",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "flex"
+        },
+        {
           "cached": 0.1,
           "context": 1050000,
           "context_display": "1.05M",
@@ -4580,21 +4705,11 @@
           "context_display": "1.05M",
           "input": 2.0,
           "output": 10.0,
-          "provider": "OpenAI",
+          "provider": "Azure",
           "quantization": "unknown",
           "sources": [
             "litellm",
             "openrouter"
-          ],
-          "tier": null
-        },
-        {
-          "cached": 0.1,
-          "input": 2.0,
-          "output": 10.0,
-          "provider": "Azure",
-          "sources": [
-            "litellm"
           ],
           "tier": null
         }
@@ -4742,6 +4857,19 @@
           "context_display": "1.05M",
           "input": 1.0,
           "output": 5.0,
+          "provider": "Google",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "global"
+        },
+        {
+          "cached": 0.05,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 1.0,
+          "output": 5.0,
           "provider": "Azure",
           "quantization": "unknown",
           "sources": [
@@ -4808,6 +4936,19 @@
           "context_display": "1.05M",
           "input": 1.0,
           "output": 5.0,
+          "provider": "Google",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "global"
+        },
+        {
+          "cached": 0.05,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 1.0,
+          "output": 5.0,
           "provider": "Azure",
           "quantization": "unknown",
           "sources": [
@@ -4827,7 +4968,7 @@
           "tier": null
         }
       ],
-      "provider_total": 4,
+      "provider_total": 5,
       "specs": [
         {
           "context": 1050000,
@@ -4944,6 +5085,19 @@
           "context_display": "1.05M",
           "input": 8.0,
           "output": 40.0,
+          "provider": "Google",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "global"
+        },
+        {
+          "cached": 0.4,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 8.0,
+          "output": 40.0,
           "provider": "OpenAI",
           "quantization": "unknown",
           "sources": [
@@ -5013,6 +5167,19 @@
           "context_display": "1.05M",
           "input": 8.0,
           "output": 40.0,
+          "provider": "Google",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "global"
+        },
+        {
+          "cached": 0.4,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 8.0,
+          "output": 40.0,
           "provider": "OpenAI",
           "quantization": "unknown",
           "sources": [
@@ -5049,7 +5216,7 @@
           "tier": "global"
         }
       ],
-      "provider_total": 4,
+      "provider_total": 5,
       "specs": [
         {
           "context": 1050000,
@@ -5166,13 +5333,12 @@
           "context_display": "1.05M",
           "input": 2.0,
           "output": 10.0,
-          "provider": "OpenAI",
+          "provider": "Google",
           "quantization": "unknown",
           "sources": [
-            "litellm",
             "openrouter"
           ],
-          "tier": null
+          "tier": "global"
         },
         {
           "cached": 0.1,
@@ -5180,7 +5346,7 @@
           "context_display": "1.05M",
           "input": 2.0,
           "output": 10.0,
-          "provider": "Azure",
+          "provider": "OpenAI",
           "quantization": "unknown",
           "sources": [
             "litellm",
@@ -5200,6 +5366,16 @@
             "openrouter"
           ],
           "tier": "global"
+        },
+        {
+          "cached": 0.1,
+          "input": 2.0,
+          "output": 10.0,
+          "provider": "Azure",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
         },
         {
           "cached": 0.2,
@@ -5235,13 +5411,12 @@
           "context_display": "1.05M",
           "input": 2.0,
           "output": 10.0,
-          "provider": "OpenAI",
+          "provider": "Google",
           "quantization": "unknown",
           "sources": [
-            "litellm",
             "openrouter"
           ],
-          "tier": null
+          "tier": "global"
         },
         {
           "cached": 0.1,
@@ -5249,7 +5424,7 @@
           "context_display": "1.05M",
           "input": 2.0,
           "output": 10.0,
-          "provider": "Azure",
+          "provider": "OpenAI",
           "quantization": "unknown",
           "sources": [
             "litellm",
@@ -5269,9 +5444,19 @@
             "openrouter"
           ],
           "tier": "global"
+        },
+        {
+          "cached": 0.1,
+          "input": 2.0,
+          "output": 10.0,
+          "provider": "Azure",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
         }
       ],
-      "provider_total": 4,
+      "provider_total": 5,
       "specs": [
         {
           "context": 1050000,
@@ -5407,6 +5592,19 @@
           "context_display": "1.05M",
           "input": 0.1,
           "output": 0.5,
+          "provider": "Google",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "global"
+        },
+        {
+          "cached": 0.01,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 0.1,
+          "output": 0.5,
           "provider": "Amazon Bedrock",
           "quantization": "unknown",
           "sources": [
@@ -5476,6 +5674,19 @@
           "context_display": "1.05M",
           "input": 0.1,
           "output": 0.5,
+          "provider": "Google",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "global"
+        },
+        {
+          "cached": 0.01,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 0.1,
+          "output": 0.5,
           "provider": "Amazon Bedrock",
           "quantization": "unknown",
           "sources": [
@@ -5498,7 +5709,7 @@
           "tier": null
         }
       ],
-      "provider_total": 7,
+      "provider_total": 8,
       "specs": [
         {
           "context": 1050000,
@@ -5513,6 +5724,19 @@
     },
     "openai-gpt-6-luna-pro": {
       "prices": [
+        {
+          "cached": 0.005,
+          "context": 1050000,
+          "context_display": "1.05M",
+          "input": 0.05,
+          "output": 0.25,
+          "provider": "OpenAI",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "flex"
+        },
         {
           "cached": 0.01,
           "context": 1050000,
@@ -5555,17 +5779,17 @@
       ],
       "prices_best": [
         {
-          "cached": 0.01,
+          "cached": 0.005,
           "context": 1050000,
           "context_display": "1.05M",
-          "input": 0.1,
-          "output": 0.5,
+          "input": 0.05,
+          "output": 0.25,
           "provider": "OpenAI",
           "quantization": "unknown",
           "sources": [
             "openrouter"
           ],
-          "tier": null
+          "tier": "flex"
         },
         {
           "cached": 0.01,
@@ -5882,19 +6106,6 @@
           "context_display": "1M",
           "input": 2.0,
           "output": 6.0,
-          "provider": "Novita",
-          "quantization": "unknown",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": null
-        },
-        {
-          "cached": 0.25,
-          "context": 1000000,
-          "context_display": "1M",
-          "input": 2.0,
-          "output": 6.0,
           "provider": "Alibaba",
           "quantization": "unknown",
           "sources": [
@@ -5906,10 +6117,7 @@
           "cached": 0.25,
           "context": 262144,
           "context_display": "262K",
-          "discount": 0.2,
           "input": 2.0,
-          "list_input": 2.5,
-          "list_output": 7.5,
           "output": 6.0,
           "provider": "Venice",
           "quantization": "unknown",
@@ -5959,19 +6167,6 @@
           "context_display": "1M",
           "input": 2.0,
           "output": 6.0,
-          "provider": "Novita",
-          "quantization": "unknown",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": null
-        },
-        {
-          "cached": 0.25,
-          "context": 1000000,
-          "context_display": "1M",
-          "input": 2.0,
-          "output": 6.0,
           "provider": "Alibaba",
           "quantization": "unknown",
           "sources": [
@@ -5983,10 +6178,7 @@
           "cached": 0.25,
           "context": 262144,
           "context_display": "262K",
-          "discount": 0.2,
           "input": 2.0,
-          "list_input": 2.5,
-          "list_output": 7.5,
           "output": 6.0,
           "provider": "Venice",
           "quantization": "unknown",
@@ -6016,13 +6208,13 @@
           "tier": null
         }
       ],
-      "provider_total": 9,
+      "provider_total": 7,
       "specs": [
         {
-          "context": 1048576,
-          "context_display": "1.05M",
-          "max_output": 65536,
-          "max_output_display": "66K",
+          "context": 1000000,
+          "context_display": "1M",
+          "max_output": 900000,
+          "max_output_display": "900K",
           "source": "openrouter",
           "tools": true,
           "url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b"
@@ -6059,31 +6251,6 @@
             "openrouter"
           ],
           "tier": null
-        },
-        {
-          "cached": 0.085,
-          "context": 1000000,
-          "context_display": "1M",
-          "input": 0.42,
-          "output": 3.0,
-          "provider": "Novita",
-          "quantization": "unknown",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": null
-        },
-        {
-          "context": 262144,
-          "context_display": "262K",
-          "input": 0.45,
-          "output": 3.2,
-          "provider": "Venice",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
         }
       ],
       "prices_best": [
@@ -6115,40 +6282,15 @@
             "openrouter"
           ],
           "tier": null
-        },
-        {
-          "cached": 0.085,
-          "context": 1000000,
-          "context_display": "1M",
-          "input": 0.42,
-          "output": 3.0,
-          "provider": "Novita",
-          "quantization": "unknown",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": null
-        },
-        {
-          "context": 262144,
-          "context_display": "262K",
-          "input": 0.45,
-          "output": 3.2,
-          "provider": "Venice",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
         }
       ],
-      "provider_total": 31,
+      "provider_total": 29,
       "specs": [
         {
           "context": 1024000,
           "context_display": "1.02M",
-          "max_output": 131072,
-          "max_output_display": "131K",
+          "max_output": 235929,
+          "max_output_display": "236K",
           "source": "openrouter",
           "tools": true,
           "url": "https://openrouter.ai/qwen/qwen3.8-27b"
@@ -6325,11 +6467,11 @@
       "epoch": {
         "access": "Closed weights",
         "as_of": "2026-09-01",
-        "ci_high": 158.32,
-        "ci_low": 153.89,
+        "ci_high": 158.15,
+        "ci_low": 153.86,
         "country": "China",
         "display": "Qwen3.8 Max (0902)",
-        "eci": 155.99,
+        "eci": 155.95,
         "organization": "Alibaba",
         "page": "https://epoch.ai/models/qwen3-8-max-0902"
       },
@@ -6470,16 +6612,6 @@
     "qwen4-max": {
       "prices": [
         {
-          "cached": 0.0525,
-          "input": 1.05,
-          "output": 3.15,
-          "provider": "Together",
-          "sources": [
-            "litellm"
-          ],
-          "tier": null
-        },
-        {
           "cached": 0.0713,
           "context": 1000000,
           "context_display": "1M",
@@ -6493,22 +6625,32 @@
           "sources": [
             "litellm",
             "openrouter"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.075,
+          "input": 1.5,
+          "output": 4.5,
+          "provider": "Together",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.075,
+          "input": 1.5,
+          "output": 4.5,
+          "provider": "Fireworks",
+          "sources": [
+            "litellm"
           ],
           "tier": null
         }
       ],
       "prices_best": [
         {
-          "cached": 0.0525,
-          "input": 1.05,
-          "output": 3.15,
-          "provider": "Together",
-          "sources": [
-            "litellm"
-          ],
-          "tier": null
-        },
-        {
           "cached": 0.0713,
           "context": 1000000,
           "context_display": "1M",
@@ -6524,9 +6666,29 @@
             "openrouter"
           ],
           "tier": null
+        },
+        {
+          "cached": 0.075,
+          "input": 1.5,
+          "output": 4.5,
+          "provider": "Together",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
+        },
+        {
+          "cached": 0.075,
+          "input": 1.5,
+          "output": 4.5,
+          "provider": "Fireworks",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
         }
       ],
-      "provider_total": 2,
+      "provider_total": 3,
       "specs": [
         {
           "context": 1000000,
@@ -6625,8 +6787,8 @@
       "provider_total": 9,
       "specs": [
         {
-          "context": 200000,
-          "context_display": "200K",
+          "context": 131072,
+          "context_display": "131K",
           "max_output": 117964,
           "max_output_display": "118K",
           "source": "openrouter",
@@ -6638,9 +6800,9 @@
     "z-ai-glm-5": {
       "prices": [
         {
-          "cached": 0.03,
-          "input": 0.15,
-          "output": 0.5,
+          "cached": 0.015,
+          "input": 0.075,
+          "output": 0.25,
           "provider": "Fireworks",
           "sources": [
             "litellm"
@@ -6688,22 +6850,6 @@
           "tier": null
         },
         {
-          "cached": 0.18,
-          "context": 202800,
-          "context_display": "203K",
-          "discount": 0.1,
-          "input": 0.9,
-          "list_input": 1.0,
-          "list_output": 3.2,
-          "output": 2.88,
-          "provider": "Novita",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
-        },
-        {
           "context": 202752,
           "context_display": "203K",
           "input": 1.0,
@@ -6715,19 +6861,6 @@
             "openrouter"
           ],
           "tier": null
-        },
-        {
-          "cached": 0.2,
-          "context": 198000,
-          "context_display": "198K",
-          "input": 1.0,
-          "output": 3.2,
-          "provider": "Venice",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
         },
         {
           "cached": 0.2,
@@ -6743,17 +6876,14 @@
           "tier": "fp8"
         },
         {
-          "cached": 0.24,
-          "context": 200000,
-          "context_display": "200K",
-          "input": 1.2,
-          "output": 4.0,
-          "provider": "Venice",
-          "quantization": "unknown",
+          "cached": 0.2,
+          "input": 1.0,
+          "output": 3.2,
+          "provider": "Novita",
           "sources": [
-            "openrouter"
+            "litellm"
           ],
-          "tier": "turbo"
+          "tier": null
         },
         {
           "cached": 0.26,
@@ -6768,9 +6898,9 @@
       ],
       "prices_best": [
         {
-          "cached": 0.03,
-          "input": 0.15,
-          "output": 0.5,
+          "cached": 0.015,
+          "input": 0.075,
+          "output": 0.25,
           "provider": "Fireworks",
           "sources": [
             "litellm"
@@ -6818,22 +6948,6 @@
           "tier": null
         },
         {
-          "cached": 0.18,
-          "context": 202800,
-          "context_display": "203K",
-          "discount": 0.1,
-          "input": 0.9,
-          "list_input": 1.0,
-          "list_output": 3.2,
-          "output": 2.88,
-          "provider": "Novita",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
-        },
-        {
           "context": 202752,
           "context_display": "203K",
           "input": 1.0,
@@ -6848,19 +6962,6 @@
         },
         {
           "cached": 0.2,
-          "context": 198000,
-          "context_display": "198K",
-          "input": 1.0,
-          "output": 3.2,
-          "provider": "Venice",
-          "quantization": "fp8",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp8"
-        },
-        {
-          "cached": 0.2,
           "context": 202752,
           "context_display": "203K",
           "input": 1.0,
@@ -6871,6 +6972,16 @@
             "openrouter"
           ],
           "tier": "fp8"
+        },
+        {
+          "cached": 0.2,
+          "input": 1.0,
+          "output": 3.2,
+          "provider": "Novita",
+          "sources": [
+            "litellm"
+          ],
+          "tier": null
         },
         {
           "cached": 0.26,
@@ -6923,16 +7034,13 @@
         },
         {
           "cached": 0.26,
-          "context": 204800,
-          "context_display": "205K",
           "input": 1.38,
           "output": 4.4,
           "provider": "Novita",
-          "quantization": "fp8",
           "sources": [
-            "openrouter"
+            "litellm"
           ],
-          "tier": "fp8"
+          "tier": null
         },
         {
           "cached": 0.26,
@@ -6994,16 +7102,13 @@
         },
         {
           "cached": 0.26,
-          "context": 204800,
-          "context_display": "205K",
           "input": 1.38,
           "output": 4.4,
           "provider": "Novita",
-          "quantization": "fp8",
           "sources": [
-            "openrouter"
+            "litellm"
           ],
-          "tier": "fp8"
+          "tier": null
         },
         {
           "cached": 0.26,
@@ -7055,36 +7160,14 @@
     "z-ai-glm-5-2": {
       "prices": [
         {
-          "cached": 0.084,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.25,
-          "input": 0.45,
-          "list_input": 0.6,
-          "list_output": 1.92,
-          "output": 1.44,
+          "cached": 0.14,
+          "input": 0.75,
+          "output": 2.4,
           "provider": "DeepInfra",
-          "quantization": "fp4",
           "sources": [
-            "openrouter"
+            "litellm"
           ],
-          "tier": "fp4/flex"
-        },
-        {
-          "cached": 0.105,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.25,
-          "input": 0.5625,
-          "list_input": 0.75,
-          "list_output": 2.4,
-          "output": 1.8,
-          "provider": "DeepInfra",
-          "quantization": "fp4",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp4"
+          "tier": null
         },
         {
           "cached": 0.143,
@@ -7101,22 +7184,6 @@
             "openrouter"
           ],
           "tier": "fp8"
-        },
-        {
-          "cached": 0.1575,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.25,
-          "input": 0.8438,
-          "list_input": 1.1251,
-          "list_output": 3.6,
-          "output": 2.7,
-          "provider": "DeepInfra",
-          "quantization": "fp4",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": "fp4/priority"
         },
         {
           "cached": 0.1932,
@@ -7262,20 +7329,14 @@
       ],
       "prices_best": [
         {
-          "cached": 0.084,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "discount": 0.25,
-          "input": 0.45,
-          "list_input": 0.6,
-          "list_output": 1.92,
-          "output": 1.44,
+          "cached": 0.14,
+          "input": 0.75,
+          "output": 2.4,
           "provider": "DeepInfra",
-          "quantization": "fp4",
           "sources": [
-            "openrouter"
+            "litellm"
           ],
-          "tier": "fp4/flex"
+          "tier": null
         },
         {
           "cached": 0.143,
@@ -7386,30 +7447,27 @@
     "z-ai-glm-5-3-flash": {
       "prices": [
         {
-          "cached": 0.0168,
+          "cached": 0.015,
           "context": 1048576,
           "context_display": "1.05M",
-          "discount": 0.44,
-          "input": 0.084,
-          "list_input": 0.15,
-          "list_output": 0.5,
-          "output": 0.28,
-          "provider": "Novita",
-          "quantization": "fp8",
+          "input": 0.075,
+          "output": 0.25,
+          "provider": "Fireworks",
+          "quantization": "unknown",
           "sources": [
             "openrouter"
           ],
-          "tier": "fp8"
+          "tier": "flex"
         },
         {
-          "cached": 0.0201,
+          "cached": 0.018,
           "context": 1048576,
           "context_display": "1.05M",
-          "discount": 0.33,
-          "input": 0.1005,
+          "discount": 0.4,
+          "input": 0.09,
           "list_input": 0.15,
           "list_output": 0.5,
-          "output": 0.335,
+          "output": 0.3,
           "provider": "DeepInfra",
           "quantization": "fp4",
           "sources": [
@@ -7495,6 +7553,19 @@
             "openrouter"
           ],
           "tier": "fp8"
+        },
+        {
+          "cached": 0.0375,
+          "context": 1048575,
+          "context_display": "1.05M",
+          "input": 0.1875,
+          "output": 0.625,
+          "provider": "Together",
+          "quantization": "unknown",
+          "sources": [
+            "openrouter"
+          ],
+          "tier": "us"
         },
         {
           "cached": 0.038,
@@ -7522,30 +7593,27 @@
       ],
       "prices_best": [
         {
-          "cached": 0.0168,
+          "cached": 0.015,
           "context": 1048576,
           "context_display": "1.05M",
-          "discount": 0.44,
-          "input": 0.084,
-          "list_input": 0.15,
-          "list_output": 0.5,
-          "output": 0.28,
-          "provider": "Novita",
-          "quantization": "fp8",
+          "input": 0.075,
+          "output": 0.25,
+          "provider": "Fireworks",
+          "quantization": "unknown",
           "sources": [
             "openrouter"
           ],
-          "tier": "fp8"
+          "tier": "flex"
         },
         {
-          "cached": 0.0201,
+          "cached": 0.018,
           "context": 1048576,
           "context_display": "1.05M",
-          "discount": 0.33,
-          "input": 0.1005,
+          "discount": 0.4,
+          "input": 0.09,
           "list_input": 0.15,
           "list_output": 0.5,
-          "output": 0.335,
+          "output": 0.3,
           "provider": "DeepInfra",
           "quantization": "fp4",
           "sources": [
@@ -7565,19 +7633,6 @@
             "openrouter"
           ],
           "tier": "nvfp4"
-        },
-        {
-          "cached": 0.03,
-          "context": 1048576,
-          "context_display": "1.05M",
-          "input": 0.15,
-          "output": 0.5,
-          "provider": "Fireworks",
-          "quantization": "unknown",
-          "sources": [
-            "openrouter"
-          ],
-          "tier": null
         },
         {
           "cached": 0.03,
@@ -7643,7 +7698,7 @@
           "tier": null
         }
       ],
-      "provider_total": 52,
+      "provider_total": 50,
       "specs": [
         {
           "context": 1048576,
